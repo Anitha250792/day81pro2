@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Teachers</h2>
+<ul class="list-group">
+  {% for teacher in teachers %}
+  <li class="list-group-item">
+    <strong>{{ teacher.name }}</strong><br>
+    <small>Courses: {{ teacher.courses.all|join:", " }}</small>
+  </li>
+  {% endfor %}
+</ul>
+{% endblock %}
